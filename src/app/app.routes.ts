@@ -1,3 +1,18 @@
 import { Routes } from '@angular/router';
-
-export const routes: Routes = [];
+import { Search} from './pages/search/search';
+import { Booking } from './pages/booking/booking';
+export const routes: Routes = [
+    {
+        path: '',
+        redirectTo: 'search',
+        pathMatch: 'full'
+    },
+    {
+        path: 'search',
+        component: Search
+    },
+    {
+        path: 'booking',
+        component: Booking 
+    }
+];

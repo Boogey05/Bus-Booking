@@ -1,0 +1,19 @@
+<h1>Bus Booking System</h1>
+<div class=" Search-container">
+    <input 
+    type = "text"
+    [(ngModel)]="departurePoint"
+    placeholder="Enter departure point"
+    >
+    <input 
+    type = "text"
+    [(ngModel)]="destinationPoint"
+    placeholder="Enter destination point"
+    >
+    <button
+    (click)="searchBuses()">
+        Search Buses
+    </button>
+
+</div>
+
